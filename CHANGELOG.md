@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Repository hygiene, no behaviour change: Dependabot for GitHub Actions and Python dependencies; actions/checkout and actions/setup-python at v7, as in the platform repositories; SECURITY.md and CITATION.cff.
+
 ## v0.1.0 - 2026-10-23
 
 First public version: the MVP and its product and team pack.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: feedback-to-roadmap
+abstract: "From a pile of user feedback to evidence per theme and an explained roadmap change proposal; the product owner decides"
+authors:
+  - given-names: Flavio
+    family-names: Mericio
+version: 0.1.0
+date-released: "2026-10-24"
+license: MIT
+repository-code: "https://github.com/flam7791/feedback-to-roadmap"
+url: "https://github.com/flam7791/feedback-to-roadmap"
+keywords:
+  - product-management
+  - user-feedback
+  - prioritisation
+  - rice
+  - human-in-the-loop
