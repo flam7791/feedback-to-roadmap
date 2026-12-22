@@ -19,9 +19,15 @@ jobs:
         run: python tools/trace.py
       - name: The worked example runs end to end
         run: python tools/demo.py --out out
-      - name: Codebook on the held-out gold set
+      - name: Evaluation gates - control, personal data, codebook; screening reported
+        run: python evals/run_eval.py
+      - name: Codebook on the held-out gold set, in full
         run: f2r measure --gold data/gold/heldout.csv
       - name: The sample is what the generator produces
         run: python tools/make_sample.py && git diff --exit-code data/
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
       - name: Scrub for material that must not be public
         run: python tools/scrub_check.py .

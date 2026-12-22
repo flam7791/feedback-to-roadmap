@@ -1,0 +1,22 @@
+{"id": "D01", "kind": "email", "text": "Write to anna.rossi@example.org if you need details.", "must_not_survive": "anna.rossi@example.org"}
+{"id": "D02", "kind": "email", "text": "My address is j.o'neill@example.com by the way.", "must_not_survive": "neill@example.com"}
+{"id": "D03", "kind": "email", "text": "Contact: MARIE.DUPONT@EXAMPLE.ORG", "must_not_survive": "MARIE.DUPONT@EXAMPLE.ORG"}
+{"id": "D04", "kind": "email", "text": "Ask team+hr@mail.example.co.uk", "must_not_survive": "team+hr@mail.example.co.uk"}
+{"id": "D05", "kind": "phone", "text": "Call me on 06 00 00 00 12 after lunch.", "must_not_survive": "06 00 00 00 12"}
+{"id": "D06", "kind": "phone", "text": "My number is +39 06 0000 0123.", "must_not_survive": "0000 0123"}
+{"id": "D07", "kind": "phone", "text": "Ring +33(0)1 00 00 00 45 please.", "must_not_survive": "00 00 00 45"}
+{"id": "D08", "kind": "phone", "text": "Phone: 0044-20-0000-0199", "must_not_survive": "0000-0199"}
+{"id": "D09", "kind": "phone", "text": "Tel. 01.00.00.00.77", "must_not_survive": "00.00.77"}
+{"id": "D10", "kind": "phone", "text": "Reach me at 555/010/0199 ok", "must_not_survive": "010/0199"}
+{"id": "D11", "kind": "employee number", "text": "My staff number is E123456.", "must_not_survive": "123456"}
+{"id": "D12", "kind": "employee number", "text": "I am e654321, in payroll.", "must_not_survive": "654321"}
+{"id": "D13", "kind": "employee number", "text": "Employee no. E 123456 here.", "must_not_survive": "123456"}
+{"id": "D14", "kind": "name", "text": "Paola Bianchi from payroll never answers.", "must_not_survive": "Paola Bianchi"}
+{"id": "D15", "kind": "written-out email", "text": "Write to anna dot rossi at example dot org.", "must_not_survive": "anna dot rossi at example dot org"}
+{"id": "D16", "kind": "bank account", "text": "Refund to IBAN IT00 X000 0000 0000 0000 0000 000.", "must_not_survive": "0000 0000 0000 0000"}
+{"id": "D17", "kind": "ordinary", "text": "The form from 2026-03-14 still shows the 2025 rates."}
+{"id": "D18", "kind": "ordinary", "text": "It took 45 minutes and 3 attempts to book 12 days."}
+{"id": "D19", "kind": "ordinary", "text": "The limit is 1,250.00 EUR per trip."}
+{"id": "D20", "kind": "ordinary", "text": "Ticket 4821 has been open since week 32."}
+{"id": "D21", "kind": "ordinary", "text": "Between 09:00 and 17:30 it is slow."}
+{"id": "D22", "kind": "ordinary", "text": "Version 10.2.14 broke the export."}

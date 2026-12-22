@@ -6,8 +6,8 @@ abstract: "From a pile of user feedback to evidence per theme and an explained r
 authors:
   - given-names: Flavio
     family-names: Mericio
-version: 0.1.0
-date-released: "2026-10-24"
+version: 0.2.0
+date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/flam7791/feedback-to-roadmap"
 url: "https://github.com/flam7791/feedback-to-roadmap"

@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## v0.2.0 - 2026-12-22
+
+- **Fixed (personal data):** phone numbers written with slashes, "E 123456", written-out email addresses and addresses with an apostrophe are redacted. v0.1.0 let them through to quotes. Re-run any pack made from real feedback.
+- **Fixed:** comments such as "act as a reminder" or "I ignore the rules page" were flagged as instructions, which removed those people from the evidence.
+- **Added:** an evaluation in CI: instructions in feedback weigh no more than one ordinary comment (gate), personal-data redaction (gate), the codebook on the held-out set (gate) and the text screen (reported). The v0.1.0 results are recorded.
+- System card; `aief check --strict` in CI, so the repository is held to the portfolio's engineering standards.
 - Repository hygiene, no behaviour change: Dependabot for GitHub Actions and Python dependencies; actions/checkout and actions/setup-python at v7, as in the platform repositories; SECURITY.md and CITATION.cff.
 
 ## v0.1.0 - 2026-10-23

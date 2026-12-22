@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "feedback-to-roadmap"
-version = "0.1.0"
+version = "0.2.0"
 description = "From a pile of user feedback to evidence per theme and an explained roadmap change proposal; the product owner decides"
 readme = "README.md"
 license = { text = "MIT" }

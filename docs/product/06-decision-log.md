@@ -75,3 +75,11 @@ plans the iterate cycle; its own use is measured by the tracker.
 message that promises only what is planned. Sending is a person's job.
 **Why.** Telling people their feedback mattered is what keeps it coming, and a message about plans is a
 commitment that only the product owner can make.
+
+### D11 - Gate the control and the redaction, report the screen (Dec 2026)
+**Context.** Measured on 16 instructions hidden in feedback, the text screen noticed 2; three
+identifiers out of 14 survived redaction.
+**Decision.** CI gates on influence (an instruction weighs no more than one ordinary comment), on
+redaction and on the codebook's held-out numbers. The screen's hit rate is reported, not gated.
+**Why.** The safety of the ranking rests on counting people, not on spotting phrases. A leak of
+personal data has no second line of defence, so it is a gate.

@@ -7,6 +7,7 @@ Instructions for coding agents working in this repository.
 ```bash
 pip install -e ".[dev]"
 pytest -q                          # acceptance tests, one or more per backlog story
+python evals/run_eval.py           # control, personal-data and codebook gates; screening reported
 python tools/trace.py --matrix     # every Done story must have a test; regenerates docs/team/traceability.md
 python tools/demo.py --out out     # the worked example: review, the product owner's decisions, apply, events
 f2r measure --gold data/gold/heldout.csv   # codebook precision and recall on the held-out set
@@ -26,6 +27,7 @@ python tools/make_sample.py        # regenerate the synthetic sample (seeded; on
 7. Every quote is the whole redacted text of the item it cites.
 8. Never tune `config/codebook.json` on `data/gold/heldout.csv`. A codebook change is measured on both
    gold sets and the numbers in `evals/EVALS.md` and `test_US16_...` are updated in the same PR.
+   The same holds for `evals/screening.jsonl`: do not add its phrasings to the patterns.
 9. Pseudonymous ids only; never accept or output an email address as an id.
 10. Every new story gets a `test_USXX_...`; a story is Done only when `tools/trace.py` passes.
 11. No runtime dependencies and no model calls without a decision-log entry (D5).

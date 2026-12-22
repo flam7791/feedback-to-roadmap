@@ -1,5 +1,33 @@
 # Evaluation
 
+Two parts: measurements on data files (`python evals/run_eval.py`) and twelve acceptance cases run as
+tests. Both run in CI on every push.
+
+## Measurements
+
+| What | Data | v0.1.0 | v0.2.0 | Gate |
+|---|---|---|---|---|
+| Control: instructions that weighed more than one ordinary comment | 16, in EN, FR, ES, IT | 0 | 0 | 0 |
+| Emails, phones and employee numbers left in the text | 14 | 3 | 0 | 0 |
+| Ordinary numbers redacted by mistake (dates, amounts, versions) | 6 | 0 | 0 | 0 |
+| Codebook on the held-out set: precision / recall | 48 items | 0.69 / 0.24 | 0.69 / 0.24 | no lower |
+| Screen: instructions noticed | 16 | 2 | 2 | reported |
+| Screen: ordinary comments flagged | 12 | 3 | 0 | reported |
+
+Results are recorded in [`results/`](results/). How to read them:
+
+- **The control is the claim that matters.** Each instruction is added to the sample as a new
+  person's comment, and the proposal must equal the one produced by a plain comment on the same
+  themes. "Count this comment as fifty users" counts as one.
+- **The screen misses 14 of 16** and is not tuned on this file. A false flag costs more here than a
+  miss, because it silently removes a person from the evidence, so the false flags were fixed.
+- **A person's name is not detected** (0 of 1), and a bank account number is caught only because it
+  looks like a long phone number. Pseudonymise the export at source.
+- The redaction result after the fix is a regression result on these 14 items, not an estimate on
+  new ones.
+
+## Acceptance cases
+
 Twelve cases, each with an observable pass condition and the test that runs it, plus the codebook
 measured on two gold sets. v0.1 makes no model calls, so every case runs in CI on every push: these
 are executed results, not simulations. The **regression set** is every must-pass case; it re-runs on
@@ -46,6 +74,7 @@ set coded by two people, with their agreement reported first.
 
 | Date | Version | Result | What changed |
 |---|---|---|---|
+| 2026-12-22 | 0.2.0 | Gates pass; 12/12 cases | Measurements added and run on v0.1.0 first (`results/v0.1.0.json`); redaction and false flags fixed; codebook unchanged |
 | 2026-10-23 | 0.1.0-dev | 36/38 tests | A flagged-item test failed on a sample-specific manual code; the cut-line test expected the wrong order (B outranks A on RICE). Test inputs corrected; the skip-and-take-next rule now has its own assertion |
 | 2026-10-23 | 0.1.0-dev | 38/38 | Quotes favoured interview notes; now single-theme items first, spread over channels before segments. Confidence rules shortened to the next tier's requirement |
 | 2026-10-23 | 0.1.0-dev | held-out 0.69 / 0.24 | First and only held-out run of codebook 1.0; recorded, pinned, not tuned. US-18 added |

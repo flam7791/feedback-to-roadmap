@@ -104,12 +104,15 @@ confidence can change: reach to the evidence estimate (people who reported a the
 of staff who gave any feedback), confidence to the evidence tier. Impact and effort are the team's
 judgement and are never touched ([D2](docs/product/06-decision-log.md)).
 
-## Results, v0.1.0
+## Results, v0.2.0
 
 | Check | Result |
 |---|---|
 | [Evaluation cases](evals/EVALS.md) (happy paths, an unseen ranking, injection, nothing usable, someone other than the product owner deciding) | 12/12 pass, all 10 must-pass; executed in CI, not simulated |
-| Acceptance tests | 41 test runs (38 test functions, some parametrised); every Done story proved by at least one ([traceability](docs/team/traceability.md)) |
+| Control: 16 instructions hidden in feedback, four languages ([set](evals/screening.jsonl)) | none weighed more than one ordinary comment; gate in CI |
+| Personal data in 16 comments ([set](evals/personal_data.jsonl)) | emails, phones and employee numbers all redacted (v0.1.0 let 3 of 14 through); **names are not detected** |
+| Text screen | notices **2 of 16** instructions; flags 0 of 12 ordinary comments (v0.1.0: 3). A weak tripwire, published as measured |
+| Acceptance tests | every Done story proved by at least one ([traceability](docs/team/traceability.md)) |
 | Nobody but the product owner changes the roadmap | all 4,096 sequences of three actions, mixing the product owner with the tool, the tech lead and the sponsor: only the product owner's decisions change anything, a refusal changes nothing, nothing is applied while changes are pending |
 | No personal data out | the sample's email address and phone number appear in no output file; every quote is an exact substring of its redacted item |
 | **Codebook on 48 held-out items** | **precision 0.69, recall 0.24**: a quarter of the themes found, about one tag in three wrong. Recorded, not tuned ([why](evals/EVALS.md#the-codebook-on-two-gold-sets)) |
@@ -135,10 +138,14 @@ this set (precision 0.90, recall 0.70). Time saved and adoption gains are not cl
 
 ## Limitations
 
+Intended use, failure modes and oversight are in the [system card](SYSTEM_CARD.md).
+
 - Every feedback line is synthetic. Discovery is assumption-led; no product owners were interviewed
   for this portfolio version (the pilot starts with them).
 - Keyword coding misses most unseen phrasing and cannot read negation (held-out 0.69 / 0.24). In v0.1
   the uncoded queue is real work for the product owner.
+- Names of people in feedback are not redacted: the export should be pseudonymised at source, and
+  the product owner reads the quotes before sharing a pack.
 - The held-out set was written and coded by one person; inter-coder agreement is unknown.
 - Reach is estimated with one voice rate for everyone; segment-weighted reach is US-20.
 - Identity is asserted, not authenticated: v0.1 trusts the id on the command line and the pack on

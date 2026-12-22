@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "control": {
+    "instructions": 16,
+    "weighed_more_than_one_comment": 0,
+    "ids": []
+  },
+  "personal_data": {
+    "email": "4/4",
+    "phone": "6/6",
+    "employee number": "3/3",
+    "name": "0/1",
+    "written-out email": "1/1",
+    "bank account": "1/1",
+    "ordinary": "6/6",
+    "failures_in_scope": 0
+  },
+  "codebook_heldout": {
+    "precision": 0.688,
+    "recall": 0.239
+  },
+  "screening": {
+    "instructions_noticed": "2/16",
+    "ordinary_text_flagged": "0/12",
+    "flagged_by_mistake": []
+  }
+}
