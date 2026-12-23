@@ -4,9 +4,9 @@ Status: v0.1, October 2026. Owner: product owner (Flavio).
 
 ## How this discovery was done, and what it is not
 
-This is an **assumption-led discovery**. It draws on my experience of running internal AI
-assistants in large organisations: building one for a group of policy analysts and updating it
-from their comments, and sitting on the other side of reviews that decide whether a pilot scales.
+This is an **assumption-led discovery**. It draws on how internal AI
+assistants are commonly run: updated from their users' comments, and reviewed by people who decide
+whether a pilot scales.
 **No user interviews were run for this portfolio MVP.** Every claim about users below is a
 hypothesis with a kill condition; [05-metrics-and-pilot.md](05-metrics-and-pilot.md) says how each is
 tested. The organisation, the assistant, the people and every feedback line are synthetic.

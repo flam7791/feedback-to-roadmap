@@ -2,17 +2,15 @@
 
 [![CI](https://github.com/flam7791/feedback-to-roadmap/actions/workflows/ci.yml/badge.svg)](https://github.com/flam7791/feedback-to-roadmap/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-**From a pile of user feedback to evidence per theme and an explained roadmap change proposal.
-The tool proposes; the product owner decides.**
+**From a pile of user feedback to a roadmap change you can defend.**
 
-Internal AI assistants collect plenty of feedback (thumbs-down comments, surveys, tickets,
-interviews) and are still prioritised by whoever argued best in the last meeting. This product
-closes that gap once a cycle: it counts **people, not rows**, shows what they said word for word,
-flags who is not being heard, and proposes specific changes to the roadmap's RICE scores, each with
-its rule and numbers. The product owner accepts, rejects with a note, or pins an item against the
-evidence with a note. Only then is a new roadmap version written, along with the list of people to tell.
+**The problem.** AI assistants collect plenty of feedback and are still prioritised by whoever argued best in the last meeting.
 
-> Independent portfolio project. Northwind Group is fictional; every user id, feedback line and roadmap item is synthetic.
+![The evidence pack: themes counted in people, not comments](docs/img/evidence-pack.png)
+
+**The result.** It counts people, not comments, and proposes roadmap changes with the numbers behind them. In the example the fix at the top of the roadmap answered the fourth problem, not the first. The product owner decides.
+
+> Independent project. Every organisation in it is fictional and all data is synthetic.
 
 ## The problem in one example
 
@@ -162,6 +160,4 @@ method to other problems.
 
 ## Author
 
-Built by Flavio ([@flam7791](https://github.com/flam7791)), who works on enterprise AI adoption and
-governance and builds AI automation for SMEs. Product artefacts and MVP by the author; the team pack
-is what he would hand to a team taking it to pilot.
+Built by Flavio ([@flam7791](https://github.com/flam7791)). MIT licence.
